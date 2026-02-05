@@ -1,0 +1,36 @@
+{
+    "$schema": "https://go.kicad.org/pcm/schemas/v1",
+    "name": "InDesignNote",
+    "description": "Professional Design Notes, Kanban Task Manager & Team Link for KiCad",
+    "description_full": "InDesignNote is a comprehensive collaboration tool for KiCad users. It features a built-in Kanban board for task management, a design note annotation system that links notes to specific PCB items (footprints, tracks, etc.), and a Team Link feature for real-time communication and cross-probing between team members.",
+    "identifier": "com.github.ajinkya.indesignnote",
+    "type": "plugin",
+    "author": {
+        "name": "Ajinkya",
+        "contact": {
+            "web": "https://github.com/ajinkya/kicad-teamLink"
+        }
+    },
+    "maintainer": {
+        "name": "Ajinkya",
+        "contact": {
+            "web": "https://github.com/ajinkya/kicad-teamLink"
+        }
+    },
+    "license": "MIT",
+    "resources": {
+        "icon": "resources/icon.png"
+    },
+    "versions": [
+        {
+            "version": "3.5.0",
+            "status": "stable",
+            "kicad_version": "7.0",
+            "platforms": [
+                "linux",
+                "windows",
+                "macos"
+            ]
+        }
+    ]
+}
